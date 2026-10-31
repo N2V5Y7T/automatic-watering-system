@@ -1,0 +1,14 @@
+# KiCad local/user-specific files
+*.kicad_prl
+*.kicad_pcb.bak
+*.kicad_sch.bak
+*-backups/
+.history/
+fp-info-cache
+*.lck
+# Autorouter intermediates (Freerouting)
+*.dsn
+*.ses
+*.rules
+# Reports
+DRC.rpt
